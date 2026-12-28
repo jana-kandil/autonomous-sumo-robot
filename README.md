@@ -4,7 +4,7 @@
 
 A two-wheel robot that fights in a sumo ring: it finds the opponent with laser distance sensors, drives under it with a low front wedge, and pushes it out, while four infrared sensors keep it from driving off the edge itself. The chassis is 3D printed in PETG, the brain is an ESP32-S3, and a browser control center is used for testing and manual driving.
 
-<img src="media/photos/robot-01.jpg" width="420" alt="BO3BO3 sumo robot on the MSA campus">
+<img src="media/photos/hero-campus.jpg" width="820" alt="The BO3BO3 autonomous sumo robot on a wooden bench at MSA University, with the MSA Loves You sign, campus buildings and mosque behind it">
 
 ## What it does
 
