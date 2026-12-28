@@ -109,6 +109,13 @@ Match footage, all shot by the team (links open the GitHub player):
 
 **Still open.** Sensor calibration and strategy tuning on a real ring, and a measured mass and RPM figure checked against the competition limits, are the next steps. The numbers on the poster and in the drawings are the design values.
 
+## Team
+
+- Jana Kandil
+- Ahmed Tarek (team leader)
+- Logain
+- Sondos
+
 ## Notes
 
 - The firmware in this repository has `REPLACE_ME` placeholders where the Wi-Fi access point password and the API token go. No real credentials are included.
