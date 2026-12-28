@@ -111,10 +111,13 @@ Match footage, all shot by the team (links open the GitHub player):
 
 ## Team
 
-- Jana Kandil
-- Ahmed Tarek (team leader)
-- Logain
-- Sondos
+- Jana Yasser Ibrahim
+- Ahmed Tarek Sabah (team leader)
+- Lojayn Ahmed Abdelmonem
+- Mina Nabil Imbaby
+- Sondos Abdelnasser Hesham
+- Rana Walid Ramadan
+- Retaj Ahmed Fawzy
 
 ## Notes
 
