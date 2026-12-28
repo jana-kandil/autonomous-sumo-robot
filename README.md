@@ -115,7 +115,7 @@ Match footage, all shot by the team (links open the GitHub player):
 - Ahmed Tarek Sabah (team leader)
 - Lojayn Ahmed Abdelmonem
 - Sondos Abdelnasser Hesham
-- Sherif Ahmed
+- Sherif Ahmed Waheeb
 
 ## Notes
 
